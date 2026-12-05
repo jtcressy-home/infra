@@ -1,5 +1,5 @@
 # Ingress is default-deny once this policy selects the pod.
-# Only MetaMCP pods in this namespace may call the bridge.
+# MetaMCP in this namespace and cloudflared in kube-system may call the bridge.
 apiVersion: cilium.io/v2
 kind: CiliumNetworkPolicy
 metadata:
@@ -13,6 +13,9 @@ spec:
         - matchLabels:
             k8s:io.kubernetes.pod.namespace: metamcp
             app.kubernetes.io/name: metamcp
+        - matchLabels:
+            k8s:io.kubernetes.pod.namespace: kube-system
+            app.kubernetes.io/name: cloudflared
       toPorts:
         - ports:
             - port: "8080"
