@@ -34,7 +34,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: simplyprint-client
-          image: docker.io/simplyprint/simplyprint-client:production-stable@sha256:d4fd3b75693f98b5149b770235586e8754b8ebd7202b4abc4b30edc950804f64
+          image: docker.io/simplyprint/simplyprint-client:production-stable@sha256:b561448f5f36c0a3e5932070dc6efb5c797b46d1a33585c75ca62cbf88aea847
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
