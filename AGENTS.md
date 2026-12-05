@@ -48,3 +48,20 @@ Analyze the repo with Explore before making changes. Follow existing patterns fo
 - Ask before substantial note writes.
 - When updating Obsidian, follow the vault conventions in `README.md`, relative to the Obsidian vault root.
 - Summarize only durable decisions, milestone status, blockers, and next steps back into Obsidian.
+
+## Bastion cluster access
+
+The Kubernetes API is reached through the Tailscale operator API proxy at
+`bastion-k8s.tailnet-4d89.ts.net`, using tailnet identity. No tokens,
+talosconfig, or SSH are needed. The old `k8s-bastion` host is dead.
+
+- Run `tailscale status`.
+- Install kubectl if it is missing.
+- Run `tailscale configure kubeconfig bastion-k8s`.
+- Verify with `kubectl get ns`.
+
+Never print or commit kubeconfig contents. If access fails, report the error.
+Do not hunt for other credentials.
+
+Cluster changes go through GitOps PRs (Argo applies). Direct writes only with
+Joel's explicit OK.
