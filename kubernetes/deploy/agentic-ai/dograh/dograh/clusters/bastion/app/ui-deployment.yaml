@@ -19,7 +19,7 @@ spec:
     spec:
       containers:
         - name: dograh-ui
-          image: ghcr.io/dograh-hq/dograh-ui:1.52.0@sha256:cf88f0e26c09f59bb15090f6a0bd3262fc3b071b975857cb12c311e0b744c8b9
+          image: ghcr.io/dograh-hq/dograh-ui:1.53.0@sha256:480c5f1943f8b3050529d56ec20837cfd668a4572866ef6ff1e2f359ddd4edc9
           ports:
             - containerPort: 3010
               name: http
