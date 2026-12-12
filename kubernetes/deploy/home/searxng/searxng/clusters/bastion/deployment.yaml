@@ -52,7 +52,7 @@ spec:
           envFrom:
             - secretRef:
                 name: searxng-secret
-          image: docker.io/searxng/searxng:2025.2.17-cc9dbde2e@sha256:00c9b06f711a8c975ee1229e7893583f0a8fc36f4458b522d92989f0c5dd2fbc
+          image: docker.io/searxng/searxng:2026.12.12-01a122555@sha256:90a1434f9681b174675c183054238a37c55da9dac86bd4b0cec14045093eac4b
           name: app
           ports:
             - containerPort: 8080
