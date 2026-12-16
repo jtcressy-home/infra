@@ -270,6 +270,9 @@ radarr:
 
     delete_old_custom_formats: true
 
+    media_management:
+      propers_and_repacks: do_not_prefer
+
     # One Radarr. Recyclarr 8.7.1 drops every instance that shares a base_url, and
     # quality sizes are global, so SQP-1 (sqp-streaming) and SQP-2/3/4 (sqp-uhd)
     # stay on this instance. sqp-uhd is the size table the old include list applied
