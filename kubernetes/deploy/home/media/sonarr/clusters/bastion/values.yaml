@@ -27,7 +27,7 @@ controllers:
       app: &appcontainer
         image:
           repository: ghcr.io/home-operations/sonarr
-          tag: rolling@sha256:57ddf9972fa347a025504135bf73f5c84e4b67d33285b43f170a501145d8c43b
+          tag: rolling@sha256:921745682cc184349373b740a146596adb6289e3a17377cdacccebaa49f8eab0
         env:
           SONARR__APP__INSTANCE: Sonarr
           SONARR__APP__THEME: dark

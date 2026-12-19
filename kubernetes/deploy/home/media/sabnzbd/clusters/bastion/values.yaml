@@ -19,7 +19,7 @@ controllers:
       permissions:
         image:
           repository: ghcr.io/home-operations/sabnzbd
-          tag: rolling@sha256:8172dc78c4e70baf88b18afca851bf77487e2e22802a6bd3502d7ef211dfb8fd
+          tag: rolling@sha256:ad31f86a7bcbdb6503ccef8e1df94b02271106de9d857de4ce9f303f3a46b810
         env:
           SABNZBD__PERMISSIONS: &completedPermissions "777"
         command:
@@ -62,7 +62,7 @@ controllers:
       app:
         image:
           repository: ghcr.io/home-operations/sabnzbd
-          tag: rolling@sha256:8172dc78c4e70baf88b18afca851bf77487e2e22802a6bd3502d7ef211dfb8fd
+          tag: rolling@sha256:ad31f86a7bcbdb6503ccef8e1df94b02271106de9d857de4ce9f303f3a46b810
         env:
           # Written into sabnzbd.ini by the permissions initContainer. This
           # image's entrypoint does not map SABNZBD__PERMISSIONS itself.
