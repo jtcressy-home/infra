@@ -28,7 +28,7 @@ spec:
           - 65536
       initContainers:
         - name: data-ownership
-          image: docker.io/gtstef/filebrowser:2.0.2-stable@sha256:de2b4c4d18485ea202ab2cdada5bd25d8f0b8ed071712c8216a67194c31285ae
+          image: docker.io/gtstef/filebrowser:2.1.1-stable@sha256:a4b5a66f29307f288f38e418a0bf0ed0bd28b47f0993131339d84de07550022b
           # The config PVC is the SQLite directory only. Chown its root so uid
           # 568 can create the database. Media is not mounted here.
           command: ["/bin/chown", "568:568", "/home/filebrowser/data"]
@@ -46,7 +46,7 @@ spec:
               mountPath: /home/filebrowser/data
       containers:
         - name: media-web
-          image: docker.io/gtstef/filebrowser:2.0.2-stable@sha256:de2b4c4d18485ea202ab2cdada5bd25d8f0b8ed071712c8216a67194c31285ae
+          image: docker.io/gtstef/filebrowser:2.1.1-stable@sha256:a4b5a66f29307f288f38e418a0bf0ed0bd28b47f0993131339d84de07550022b
           env:
             - name: HOME
               value: /tmp
