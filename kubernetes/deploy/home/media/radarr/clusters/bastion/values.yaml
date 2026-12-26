@@ -27,7 +27,7 @@ controllers:
       app: &appcontainer
         image:
           repository: ghcr.io/home-operations/radarr
-          tag: rolling@sha256:01ab4edc881b117e30972482ae4362c13ca76ee73c891a7581cffe597d43ca31
+          tag: rolling@sha256:ea10683a300bada07014f0aced845487aeef8b0956e179b9a183bcfcb7c9ef73
         env:
           RADARR__APP__INSTANCENAME: Radarr
           RADARR__APP__THEME: dark
