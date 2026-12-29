@@ -80,7 +80,7 @@ spec:
               memory: 128Mi
       containers:
         - name: dograh-api
-          image: ghcr.io/dograh-hq/dograh-api:1.55.0@sha256:415d3423b1c7bc0b6e825ba5a88e12f407cbbba894db993c1f206213b1686bf3
+          image: ghcr.io/dograh-hq/dograh-api:1.56.0@sha256:37330555240e37baab28570613981cec3111e1b66851e1807f9f6715de75b202
           ports:
             - containerPort: 8000
               name: http
