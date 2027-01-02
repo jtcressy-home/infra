@@ -1,0 +1,6 @@
+resource_providers:
+  - name: local-radarr-cfs
+    type: custom-formats
+    path: /config/custom-formats
+    service: radarr
+    replace_default: false

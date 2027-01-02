@@ -9,6 +9,13 @@ configMapGenerator:
   - name: recyclarr-configmap
     files:
       - ./resources/recyclarr.yml
+      - ./resources/settings.yml
+  - name: recyclarr-local-cfs
+    files:
+      - ./resources/custom-formats/1080p.json
+      - ./resources/custom-formats/720p.json
+      - ./resources/custom-formats/local-telesync.json
+      - ./resources/custom-formats/local-sdr-hdtv-2160p.json
 generatorOptions:
   disableNameSuffixHash: true
 

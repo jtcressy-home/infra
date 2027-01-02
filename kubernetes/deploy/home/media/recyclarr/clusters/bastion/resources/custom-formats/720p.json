@@ -1,0 +1,28 @@
+{
+  "trash_id": "b2be17d608fc88818940cd1833b0b24c",
+  "trash_scores": {
+    "default": 5
+  },
+  "name": "720p",
+  "includeCustomFormatWhenRenaming": false,
+  "specifications": [
+    {
+      "name": "720p",
+      "implementation": "ResolutionSpecification",
+      "negate": false,
+      "required": true,
+      "fields": {
+        "value": 720
+      }
+    },
+    {
+      "name": "Not TELESYNC",
+      "implementation": "SourceSpecification",
+      "negate": true,
+      "required": true,
+      "fields": {
+        "value": 2
+      }
+    }
+  ]
+}
