@@ -53,3 +53,16 @@ persistence:
       - path: /config/recyclarr.yml
         subPath: recyclarr.yml
         readOnly: true
+  settings-file:
+    type: configMap
+    name: recyclarr-configmap
+    globalMounts:
+      - path: /config/settings.yml
+        subPath: settings.yml
+        readOnly: true
+  local-cfs:
+    type: configMap
+    name: recyclarr-local-cfs
+    globalMounts:
+      - path: /config/custom-formats
+        readOnly: true

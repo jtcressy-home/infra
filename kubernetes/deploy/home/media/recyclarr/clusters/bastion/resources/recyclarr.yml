@@ -299,6 +299,8 @@ radarr:
             qualities:
               - WEBDL-2160p
               - WEBRip-2160p
+          - name: HDTV-2160p
+            enabled: true
           - name: Bluray|WEB-1080p
             qualities:
               - Bluray-1080p
@@ -466,3 +468,15 @@ radarr:
           - name: SQP-2
           - name: SQP-3
           - name: SQP-4
+
+      # SQP-1: consistent scores for TELESYNC and SDR HDTV-2160p/DCP
+      - trash_ids:
+          - 6f1a0d8c3b924e57a1c4d2e8f9073b61 # Local TELESYNC
+        assign_scores_to:
+          - name: SQP-1 (2160p)
+            score: 50
+      - trash_ids:
+          - 8a3c5e71d0244f69b8e2c1764d905a32 # Local SDR HDTV-2160p
+        assign_scores_to:
+          - name: SQP-1 (2160p)
+            score: 10050
