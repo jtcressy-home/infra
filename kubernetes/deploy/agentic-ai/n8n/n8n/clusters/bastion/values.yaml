@@ -1,6 +1,6 @@
 image:
   repository: n8nio/n8n
-  tag: 2.13.0@sha256:34fd08a7958bcb1e10f0756c58ce83a0df282cff5ddcb295139ac8d0955558e7
+  tag: 3.8.6@sha256:592fd649373ab832def7de269a7cbfa9b623c49172ce686d4cd995463b4b2335
 
 timezone: America/Chicago
 
